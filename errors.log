@@ -1,0 +1,6 @@
+[2m2025-12-05T18:49:03.795460Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-05T18:49:09.483834Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'zebar'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-12-05T18:50:49.726221Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-05T18:51:08.080519Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
